@@ -746,11 +746,7 @@ Daftar ini dapat diperbarui mengikuti perubahan kebutuhan dan pengembangan aplik
 
 ---
 
-## 19. Lisensi dan Penggunaan
 
-Repository ini merupakan proyek backend aplikasi reimbursement. Ketentuan penggunaan, distribusi, dan kontribusi mengikuti kebijakan pemilik repository atau organisasi yang menaunginya.
-
----
 
 <p align="center">
   <sub>Backend Reimburse · Technical Documentation</sub>
