@@ -127,3 +127,4 @@ def request_revision(db: Session, claim_id: int, payload, user: User, ip: str | 
         f"Klaim '{claim.title}' dikembalikan oleh {user.full_name} ({user.role}).\nCatatan: {payload.note}",
     )
     return get_claim(db, claim.id)
+# //
